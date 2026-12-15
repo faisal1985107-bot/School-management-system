@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar">
+    <h2>🎓 Yousha Global School</h2>
+    <p class="school-label">MANAGEMENT SYSTEM</p>
+
+    <nav>
+      <button class="nav-btn active" data-page="dashboard">🏠 Dashboard</button>
+      <button class="nav-btn" data-page="students">👨‍🎓 Students</button>
+      <button class="nav-btn" data-page="teachers">👨‍🏫 Teachers</button>
+      <button class="nav-btn" data-page="attendance">📅 Attendance</button>
+      <button class="nav-btn" data-page="fees">💰 Fees</button>
+      <button class="nav-btn" data-page="examinations">📝 Examinations</button>
+      <button class="nav-btn" data-page="timetable">🕒 Timetable</button>
+      <button class="nav-btn" data-page="parents">👪 Parent Portal</button>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h2 id="page-title">Dashboard</h2>
+        <p>Welcome to your school management system</p>
+      </div>
+      <span class="admin">Administrator</span>
+    </header>
+
+    <section id="dashboard" class="page active">
+      <h3>School Overview</h3>
+
+      <div class="stats">
+        <div class="stat-card">
+          <span>Total Students</span>
+          <h2 id="student-count">0</h2>
+        </div>
+        <div class="stat-card">
+          <span>Total Teachers</span>
+          <h2 id="teacher-count">0</h2>
+        </div>
+        <div class="stat-card">
+          <span>Attendance Today</span>
+          <h2 id="attendance-count">0</h2>
+        </div>
+        <div class="stat-card">
+          <span>Fee Collection</span>
+          <h2 id="fee-count">Rs. 0</h2>
+        </div>
+      </div>
+
+      <div class="welcome-card">
+        <h2>Welcome, Administrator!</h2>
+        <p>Manage your students, teachers, fees, attendance and examinations from one place.</p>
+      </div>
+    </section>
+
+    <section id="students" class="page">
+      <h3>Student Management</h3>
+
+      <form id="student-form" class="panel">
+        <h3>Register New Student</h3>
+
+        <input id="student-name" placeholder="Student full name" required>
+        <input id="student-roll" placeholder="Roll number" required>
+        <input id="student-class" placeholder="Class / Section" required>
+        <input id="student-parent" placeholder="Parent name" required>
+        <input id="student-phone" type="tel" placeholder="Parent phone number" required>
+
+        <button type="submit" class="primary">Add Student</button>
+      </form>
+
+      <div class="panel">
+        <h3>Student Records</h3>
+        <input id="student-search" placeholder="Search student...">
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Roll No.</th>
+                <th>Class</th>
+                <th>Parent</th>
+                <th>Phone</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="student-list"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="teachers" class="page">
+      <div class="panel">
+        <h3>Teacher Management</h3>
+        <p>Teacher registration and records will be developed in Step 3.</p>
+      </div>
+    </section>
+
+    <section id="attendance" class="page">
+      <div class="panel">
+        <h3>Attendance Management</h3>
+        <p>Daily student attendance will be developed in Step 4.</p>
+      </div>
+    </section>
+
+    <section id="fees" class="page">
+      <div class="panel">
+        <h3>Fee Management</h3>
+        <p>Fee vouchers and payment records will be developed in Step 5.</p>
+      </div>
+    </section>
+
+    <section id="examinations" class="page">
+      <div class="panel">
+        <h3>Examination Management</h3>
+        <p>Marks, grades and report cards will be developed in Step 6.</p>
+      </div>
+    </section>
+
+    <section id="timetable" class="page">
+      <div class="panel">
+        <h3>Class Timetable</h3>
+        <p>Class schedules and teacher allocations will be developed in Step 7.</p>
+      </div>
+    </section>
+
+    <section id="parents" class="page">
+      <div class="panel">
+        <h3>Parent Portal</h3>
+        <p>Parent login and student progress will be developed in Step 8.</p>
+      </div>
+    </section>
+
+    <footer>
+      School Management System © 2026
+    </footer>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
